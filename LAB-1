@@ -1,0 +1,36 @@
+CREATE DATABASE SMIT_25030601003
+
+CREATE TABLE COURSE (
+	CourseId int ,
+	CourseName varchar(20),
+
+	Duration varchar(20),
+	Fees int,
+	)
+
+	INSERT INTO COURSE VALUES(1,'BCA' ,'2 YEARS',90000);
+	SELECT * FROM COURSE
+	INSERT INTO COURSE VALUES(2,'BSc.IT' ,'3 YEARS',85000);
+	INSERT INTO COURSE VALUES(3,'MSc.IT' ,'2 YEARS',110000);
+	INSERT INTO COURSE VALUES(4,'BBA' ,'3 YEARS',80000);
+	SELECT * FROM COURSE
+
+CREATE TABLE FACULTY(
+	SrNo int,
+	Facultyname varchar(20),
+	Facultycourse varchar(20),
+	PhoneNumber int,
+	Salary int,
+	JoiningDate date
+	)
+
+INSERT INTO FACULTY values (1,'Patel Yagna' , 'Web-dev', 1234567890 , 89000 ,'2024-08-09');
+INSERT INTO FACULTY values (2,'Patel Ronak' , 'OAT', 1234567899 , 99000 ,'2023-07-03');
+INSERT INTO FACULTY values (3,'Patel Smit' , 'OS', 1234567898 , 89000 ,'2021-06-01');
+INSERT INTO FACULTY values (4,'Patel Krunal' , 'ES', 1234567894 , 99000 ,'2022-04-05');
+
+select * FROM FACULTY
+
+		
+
+

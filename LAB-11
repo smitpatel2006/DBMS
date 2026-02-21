@@ -1,0 +1,105 @@
+USE SMIT_25030601003
+							--LAB-11
+
+							--Part – A
+
+--1. Find the length of following. (I) NULL (II) ‘ hello ’ (III) Blank
+
+SELECT LEN('NULL') AS LENTH_1 , LEN('  hello ') AS LENTH_2 , LEN('HELLO') AS LENTH_3
+
+--2. Display your name in lower & upper case.
+
+SELECT LOWER('YAGNA PATEL') AS LOWER_CASE
+SELECT UPPER('yagna patel') AS UPPER_CASE
+
+--3. Display first three characters of your name.
+
+SELECT LEFT('YAGNA PATEL',3) AS FIRST_THREE
+
+--4. Display 3rd to 10th character of your name.
+
+SELECT SUBSTRING('PATEL123YAGNA',3,8)
+
+--5. Write a query to convert ‘abc123efg’ to ‘abcXYZefg’ & ‘abcabcabc’ to ‘ab5ab5ab5’ using REPLACE.
+
+SELECT REPLACE('abc123efg' , '123' , 'XYZ') AS SUB_1
+SELECT REPLACE('abcabcabc' , 'cabcabc' , '5ab5ab5') AS SUB_2
+
+--6. Write a query to display ASCII code for ‘a’,’A’,’z’,’Z’, 0, 9.
+
+SELECT ASCII('a') AS ASCII_1,
+	   ASCII('A') AS ASCII_2,
+	   ASCII('z') AS ASCII_3,
+       ASCII('Z') AS ASCII_4,
+       ASCII('0') AS ASCII_5,
+       ASCII('9') AS ASCII_6
+
+--7. Write a query to display character based on number 97, 65,122,90,48,57
+
+SELECT CHAR(97) AS CHAR_1,
+	   CHAR(65) AS CHAR_2,
+	   CHAR(122) AS CHAR_3,
+	   CHAR(90) AS CHAR_4,
+	   CHAR(48) AS CHAR_5,
+	   CHAR(57) AS CHAR_6
+
+
+							--Part – B
+
+--8. Write a query to remove spaces from left of a given string ‘ hello world ‘.
+
+SELECT LTRIM(' hello world ') AS LTRIM_
+
+--9. Write a query to remove spaces from right of a given string ‘ hello world ‘.
+
+SELECT RTRIM(' hello world ') AS RTRIM_
+
+--10. Write a query to display first 4 & Last 5 characters of ‘SQL Server’.
+
+SELECT LEFT('SQL Server' , 4) AS FIRST_4
+SELECT RIGHT('SQL Server' , 5) AS LAST_5
+
+--11. Write a query to convert a string ‘1234.56’ to number (Use CAST()).
+
+SELECT CAST('1234.56' AS FLOAT) AS NUMBER
+
+--12. Write a query to convert a float 10.58 to integer (UseCONVERT()).
+
+SELECT CONVERT(INT , 10.58) AS INT_
+
+--13. Put 10 space before your name using function.
+
+SELECT SPACE(10) + 'YAGNA' AS SPACE_
+
+--14. Combine two strings (Your name & Surname) using + sign as well as CONCAT ().
+							
+SELECT CONCAT('YAGNA' , 'PATEL' ) AS CONCAT_
+SELECT 'YAGNA' + 'PATEL'  AS ADD_
+
+							
+							--Part – C
+
+--15. Find reverse of “Darshan”.
+
+SELECT REVERSE('DARSHAN') AS REV
+
+--16. Repeat your name 3 times.
+
+SELECT REPLICATE('YAGNA' , 3) AS REPLICATES
+
+--17. Write a query to display first 3 & Last 3 characters of ‘your name’.
+
+SELECT LEFT('YAGNA PATEL',3) AS FIRST_THREE
+SELECT RIGHT('YAGNA PATEL',3) AS LAST_THREE
+
+--18. From Data, returns the first non-null value in a list. (Use COALESCE())
+
+SELECT COALESCE(NULL , NULL , 'YAGNA' ) AS FIRST_NON_NULL
+
+--19. Tests whether the expression is numeric. (Use ISNUMERIC())
+
+SELECT ISNUMERIC('YAGNA') AS NUMERICS
+
+--20. Search for "t" in string "Customer", and return its position. (Use CHARINDEX())
+
+SELECT CHARINDEX( 't' , 'Customer' )
